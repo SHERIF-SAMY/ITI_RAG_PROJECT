@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-openai
+langserve
+fastapi
+uvicorn
+faiss-cpu
+gradio
+pymupdf
+pdfplumber
+python-docx
+tiktoken
+openai
+sentence-transformers
+langchain-openai
+python-dotenv
